@@ -2,6 +2,8 @@
 
 A reusable React **Loan EMI Calculator** component built with Modern JavaScript (ES6+ / JSX) and Vite, structured with a framework-agnostic financial domain layer and unit-tested accounting invariants.
 
+***Live Project Link:***       [Link](https://loan-emi-calculator-chi-eight.vercel.app/)
+
 - **Setup & Run Guide:** [HOW_TO_RUN.md](./HOW_TO_RUN.md)
 - **Full Architecture & Technical Walkthrough:** [PROJECT_EXPLANATION.md](./PROJECT_EXPLANATION.md)
 
